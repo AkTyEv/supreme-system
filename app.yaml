@@ -1,0 +1,15 @@
+runtime: python311
+
+env: standard
+
+entrypoint: python main_bot.py
+
+env_variables:
+  MAIN_BOT_TOKEN: "8989206262:AAG5T-srN4K_l2CXX56n9S8sqLvoou6UvsQ"
+  ADMIN_BOT_TOKEN: "8877756945:AAHj7SXDAyXKPWHm1jfgkS9OSmaiMjsJtNw"
+  ADMIN_IDS: "8651185206"
+  DATABASE_URL: "sqlite:///casino.db"
+
+automatic_scaling:
+  min_instances: 1
+  max_instances: 1
